@@ -36,13 +36,13 @@ Starting from **Day 030**, the daily challenges systematically advance through t
 | File | Topic | Date | Status |
 | :--- | :--- | :---: | :---: |
 | [`Day001_Window_Functions_And_CTEs.sql`](daily/Day001_Window_Functions_And_CTEs.sql) | Advanced SQL - Window Functions, CTEs & Hierarchical Queries | 2026-11-02 | `Verified` |
-| [`Day002_Indexing_BTree_And_Explain_Analyze.sql`](daily/Day002_Indexing_BTree_And_Explain_Analyze.sql) | Query Optimization - Indexing Strategies & EXPLAIN Analysis | 2026-12-02 | `Verified` |
-| [`Day003_ACID_Transactions_And_Isolation_Levels.sql`](daily/Day003_ACID_Transactions_And_Isolation_Levels.sql) | Transactions - ACID Properties & Isolation Levels | 2026-12-02 | `Verified` |
-| [`Day004_Database_Normalization_1NF_to_BCNF.sql`](daily/Day004_Database_Normalization_1NF_to_BCNF.sql) | Schema Design - Normalization (1NF -> 2NF -> 3NF -> BCNF) | 2026-12-02 | `Verified` |
-| [`Day005_Triggers_And_Audit_Logging.sql`](daily/Day005_Triggers_And_Audit_Logging.sql) | Data Integrity - Triggers & Audit Trails | 2026-12-02 | `Verified` |
-| [`Day006_Correlated_Subqueries_Vs_Joins.sql`](daily/Day006_Correlated_Subqueries_Vs_Joins.sql) | Correlated Subqueries vs EXISTS vs Inner Joins | 2026-12-02 | `Verified` |
-| [`Day007_Complex_Joins_And_Calendar_Tables.sql`](daily/Day007_Complex_Joins_And_Calendar_Tables.sql) | Continuous Time-Series Reporting with Calendar Tables | 2026-12-02 | `Verified` |
-| [`Day008_Row_Level_Locking_And_Deadlocks.sql`](daily/Day008_Row_Level_Locking_And_Deadlocks.sql) | Concurrency Control - Pessimistic Locking | 2026-12-02 | `Verified` |
+| [`Day002_Indexing_BTree_And_Explain_Analyze.sql`](daily/Day002_Indexing_BTree_And_Explain_Analyze.sql) | Query Optimization - Indexing Strategies & EXPLAIN Analysis | 2026-12-04 | `Verified` |
+| [`Day003_ACID_Transactions_And_Isolation_Levels.sql`](daily/Day003_ACID_Transactions_And_Isolation_Levels.sql) | Transactions - ACID Properties & Isolation Levels | 2026-12-04 | `Verified` |
+| [`Day004_Database_Normalization_1NF_to_BCNF.sql`](daily/Day004_Database_Normalization_1NF_to_BCNF.sql) | Schema Design - Normalization (1NF -> 2NF -> 3NF -> BCNF) | 2026-12-04 | `Verified` |
+| [`Day005_Triggers_And_Audit_Logging.sql`](daily/Day005_Triggers_And_Audit_Logging.sql) | Data Integrity - Triggers & Audit Trails | 2026-12-04 | `Verified` |
+| [`Day006_Correlated_Subqueries_Vs_Joins.sql`](daily/Day006_Correlated_Subqueries_Vs_Joins.sql) | Correlated Subqueries vs EXISTS vs Inner Joins | 2026-12-04 | `Verified` |
+| [`Day007_Complex_Joins_And_Calendar_Tables.sql`](daily/Day007_Complex_Joins_And_Calendar_Tables.sql) | Continuous Time-Series Reporting with Calendar Tables | 2026-12-04 | `Verified` |
+| [`Day008_Row_Level_Locking_And_Deadlocks.sql`](daily/Day008_Row_Level_Locking_And_Deadlocks.sql) | Concurrency Control - Pessimistic Locking | 2026-12-04 | `Verified` |
 | [`Day009_Database_Deadlock_Mitigation.sql`](daily/Day009_Database_Deadlock_Mitigation.sql) | Deadlock Detection & Resolution | 2026-11-06 | `Verified` |
 | [`Day010_JSON_Datatypes_And_NoSQL_Queries.sql`](daily/Day010_JSON_Datatypes_And_NoSQL_Queries.sql) | Semi-Structured Data & JSONB Queries | 2026-11-07 | `Verified` |
 | [`Day011_Materialized_Views_Aggregation.sql`](daily/Day011_Materialized_Views_Aggregation.sql) | Materialized Views & Summary Tables | 2026-11-08 | `Verified` |
@@ -77,6 +77,7 @@ Starting from **Day 030**, the daily challenges systematically advance through t
 | [`Day040_Two_Phase_Locking_Strict_vs_Rigorous.sql`](daily/Day040_Two_Phase_Locking_Strict_vs_Rigorous.sql) | REC Unit IV - Two-Phase Locking (2PL) Protocols (Basic, Strict & Rigorous) | 2026-11-30 | `Verified` |
 | [`Day041_Database_Recovery_ARIES_Algorithm_Simulation.sql`](daily/Day041_Database_Recovery_ARIES_Algorithm_Simulation.sql) | REC Unit IV - Crash Recovery: ARIES Algorithm (Analysis, Redo, Undo) | 2026-12-01 | `Verified` |
 | [`Day042_Shadow_Paging_Vs_Write_Ahead_Logging.sql`](daily/Day042_Shadow_Paging_Vs_Write_Ahead_Logging.sql) | REC Unit IV - Shadow Paging Architecture vs Write-Ahead Logging Recovery | 2026-12-02 | `Verified` |
+| [`Day043_NoSQL_vs_RDBMS_And_CAP_Theorem_Analysis.sql`](daily/Day043_NoSQL_vs_RDBMS_And_CAP_Theorem_Analysis.sql) | REC Unit V - NoSQL vs RDBMS Architecture & CAP Theorem Tradeoffs | 2026-12-04 | `Verified` |
 
 ---
 
